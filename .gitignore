@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Environment variables (contains API keys - DO NOT commit)
+.env
+server/.env
+
+# Build output
+dist/
+
+# Uploads (temporary files)
+server/uploads/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+
+# Source maps
+*.map
